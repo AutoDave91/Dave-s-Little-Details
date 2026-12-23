@@ -21,6 +21,10 @@ A utility module for FoundryVTT that provides three handy macros:
 - Sets the token ownership to allow all players to loot
 - sends message in chat
 
+### 4. And Stay Down
+- run once per load
+- sets Monk's Bloodsplatter to -100 sorting (living tokens walk right over em) and disables the ability to target the blood.
+
 ## Installation
 
 1. Upload the module to your `/modules` directory.

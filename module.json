@@ -13,7 +13,7 @@
         {
             "name": "daves-little-details-macros",
             "label": "Dave's Little Details Macros",
-            "path": "packs/daves-little-details-macros",
+            "path": "packs/daves-little-details-macros.db",
             "entity": "Macro",
             "type": "Macro",
             "package": "daves-little-details"
